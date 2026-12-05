@@ -1,13 +1,28 @@
-# Forza Horizon Car Collection Tracker
+# 🏎️ Forza Horizon Car Collection Tracker
 
-A desktop app to track which Forza Horizon cars you own, with smart search,
-filters, tags, light/dark themes, TXT export and optional access from a phone,
-Steam Deck or any browser on your network. Built with Python + Tkinter (no
-runtime dependencies) and packaged into a single Windows `.exe`.
+A desktop app to track which **Forza Horizon 6** and **Forza Horizon 5** cars
+you own: smart search, filters, tags, series tracking, light/dark themes and
+cloud sync with your other PCs and the **Steam Deck**. Built with Python +
+Tkinter (no runtime dependencies) and packaged into a single Windows `.exe`.
 
-![Version](https://img.shields.io/badge/version-1.5.0-blue)
+[![Release](https://img.shields.io/github/v/release/K1tsune12/forza-car-tracker?color=4f8cff)](https://github.com/K1tsune12/forza-car-tracker/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/K1tsune12/forza-car-tracker/total?color=5ad17a)](https://github.com/K1tsune12/forza-car-tracker/releases)
+![Platform](https://img.shields.io/badge/platform-Windows-0078d6)
+![Python](https://img.shields.io/badge/python-3.x-ffc857)
+[![Steam Deck](https://img.shields.io/badge/Steam%20Deck-plugin-c77dff)](https://github.com/K1tsune12/decky-forza-car-tracker)
 
-## Features
+## ⬇️ Download
+
+Grab the latest **Forza-Car-Tracker-vX.Y.Z.exe** from
+[Releases](https://github.com/K1tsune12/forza-car-tracker/releases/latest) and
+run it: single file, no install. Your progress is saved next to the app, so
+updating is just replacing the `.exe`.
+
+On a **Steam Deck**? The
+[Decky plugin](https://github.com/K1tsune12/decky-forza-car-tracker) shows the
+same lists in Gaming Mode and syncs with this app.
+
+## ✨ Features
 
 - 🎮 **Two games in tabs**: **Forza Horizon 6** (681 cars) and **Forza Horizon 5**
   (902 cars). Each game keeps its own progress, tags and view.
@@ -40,7 +55,7 @@ runtime dependencies) and packaged into a single Windows `.exe`.
   position and theme.
 - ⤓ **Export to TXT**: the current results or just the selected cars.
 
-## Search syntax
+## 🔍 Search syntax
 
 Every term must match. Text is case and accent insensitive.
 
@@ -62,7 +77,7 @@ Portuguese and Spanish field names work too: `marca:`, `tipo:`, `classe:` /
 `clase:`, `pais:`, `ano:`, `serie:novo` / `serie:nuevo`, `status:falta`,
 `estado:tengo`.
 
-## Web access (phone, Steam Deck, browser)
+## 🌐 Web access (phone, Steam Deck, browser)
 
 1. Click **🌐 Web** in the header and turn it on.
 2. On the other device, open the address shown (e.g. `http://192.168.0.10:47390`).
@@ -74,7 +89,7 @@ network can reach it; if Windows Firewall asks, allow private networks. With
 *Keep running in the tray when closed* on, web access keeps working after you
 close the window.
 
-## Cloud sync (PC, Steam Deck, other PCs)
+## ☁️ Cloud sync (PC, Steam Deck, other PCs)
 
 Progress, tags and preferences (language, theme, filters, tray options) can sync
 through a **secret GitHub gist** on your account:
@@ -104,8 +119,10 @@ shows the same lists in Gaming Mode. With web access on, **Settings, Cloud sync,
 Pair a device** shows a one-time code (valid 3 minutes) that lets the plugin copy
 the sync setup from this app, so you never type the token on the Deck. The web
 access code can't be used for pairing, so sharing it never shares your token.
+Pair on your home network: web access is plain HTTP, so the token crosses the
+local network unencrypted during pairing.
 
-## Run from source
+## 🐍 Run from source
 
 ```bash
 python src/forza_car_tracker.py
@@ -115,13 +132,13 @@ Requires Python 3.x (standard library + Tkinter only). Add `--minimized` to
 start hidden. Opening the app a second time brings the running window to the
 front instead of starting another copy.
 
-## Build the executable
+## 📦 Build the executable
 
 Run `packaging/build.bat` (Windows). It installs PyInstaller and produces
 `dist/Forza Car Tracker.exe`, a single self-contained file with the car lists,
 logo and icon bundled in.
 
-## Project layout
+## 🗂️ Project layout
 
 ```
 forza-car-tracker/
@@ -139,6 +156,8 @@ forza-car-tracker/
   packaging/build.bat         Builds the .exe with PyInstaller
 ```
 
+## 💾 Your data
+
 Your data lives next to the app (next to the `.exe` when built, or the project
 root from source): `owned_fh6.json` / `owned_fh5.json` (progress),
 `tags_fh6.json` / `tags_fh5.json` (tags), `settings.json` (preferences and
@@ -148,7 +167,7 @@ sync), `cloud_sync.json` (sync token and gist) and `backups/` (local copies of
 the synced data). An older
 single-file `owned_cars.json` is migrated to FH6 automatically.
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 This is an unofficial fan-made tool. *Forza Horizon*, its logo and the car
 list are property of Microsoft / Playground Games. Not affiliated with or

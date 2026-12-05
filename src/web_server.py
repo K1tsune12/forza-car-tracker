@@ -34,7 +34,7 @@ def _read_access():
             data = json.load(f)
         if isinstance(data, dict):
             return data
-    except (FileNotFoundError, json.JSONDecodeError):
+    except (OSError, ValueError):      # missing, unreadable, not JSON, not UTF-8
         pass
     return {}
 
@@ -84,8 +84,12 @@ class WebAccess:
         self._lock = threading.Lock()
         self._fails = {}          # ip -> (count, first_fail_time)
         data = _read_access()
-        self.code = data.get("code") or self._new_code()
-        self.tokens = [t for t in data.get("tokens", []) if isinstance(t, str)]
+        code = data.get("code")
+        valid = isinstance(code, str) and len(code) == 6 and code.isdigit()
+        self.code = code if valid else self._new_code()
+        tokens = data.get("tokens")
+        self.tokens = [t for t in tokens if isinstance(t, str) and t] \
+            if isinstance(tokens, list) else []
         self._save()
 
     # ---- access code / devices ----
@@ -95,7 +99,10 @@ class WebAccess:
 
     def _save(self):
         with self._lock:
-            _write_access({"code": self.code, "tokens": self.tokens[-MAX_TOKENS:]})
+            try:
+                _write_access({"code": self.code, "tokens": self.tokens[-MAX_TOKENS:]})
+            except OSError:
+                pass        # read-only folder: the code just lasts until the app closes
 
     def regenerate_code(self):
         """New code; every device that used the old one must sign in again."""
@@ -252,6 +259,11 @@ class _Handler(BaseHTTPRequestHandler):
         return self.access.check_token(self._token())
 
     def _body(self):
+        # JSON only: a plain form on another site can't send this type without
+        # a CORS preflight, which this server never answers
+        ctype = (self.headers.get("Content-Type") or "").split(";")[0].strip().lower()
+        if ctype != "application/json":
+            return {}
         try:
             n = int(self.headers.get("Content-Length", "0"))
         except ValueError:

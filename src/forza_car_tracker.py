@@ -53,8 +53,8 @@ def _refresh_labels():
 # ----------------------------------------------------------------------------
 # Preferences shared through cloud sync (window size/position, web access and the
 # start-with-Windows entry stay per device).
-SYNCED_SETTINGS = ("language", "theme", "view", "minimize_to_tray", "close_to_tray",
-                   "start_minimized")
+SYNCED_SETTINGS = ("language", "theme", "view", "columns", "minimize_to_tray",
+                   "close_to_tray", "start_minimized")
 
 THEMES = {
     "dark": {
@@ -303,11 +303,32 @@ class CarTracker(tk.Tk):
         self.tree["displaycolumns"] = [c for c in self._all_columns()
                                        if c == "Car Name" or c not in hidden]
 
+    def _load_hidden(self, game):
+        cols = self.settings.get("columns")
+        hidden = cols.get(game) if isinstance(cols, dict) else None
+        if hidden is None:      # 1.5.0 test builds kept them inside the view
+            views = self.settings.get("view")
+            v = views.get(game) if isinstance(views, dict) else None
+            hidden = v.get("hidden") if isinstance(v, dict) else None
+            if isinstance(hidden, list):        # move them to their own key
+                if not isinstance(cols, dict):
+                    cols = self.settings["columns"] = {}
+                cols[game] = [c for c in hidden if isinstance(c, str)]
+        self.hidden_cols = {c for c in hidden if isinstance(c, str) and c != "Car Name"} \
+            if isinstance(hidden, list) else set()
+
     def _toggle_column(self, col):
         if col in self.hidden_cols:
             self.hidden_cols.discard(col)
         else:
             self.hidden_cols.add(col)
+            if col == self.sort_col:          # no title left to show or reset the sort
+                self.sort_col, self.sort_reverse = None, False
+                self.refresh_table()
+        cols = self.settings.get("columns")
+        if not isinstance(cols, dict):
+            cols = self.settings["columns"] = {}
+        cols[self.active_game] = sorted(self.hidden_cols)
         self._apply_columns()
         self._save_view()
 
@@ -469,7 +490,9 @@ class CarTracker(tk.Tk):
         self.search_hint = self._label(self.search_box, tr("search_hint"), "search_hint",
                                        font=("Segoe UI", 10))
         self.search_hint.bind("<Button-1>", lambda e: self.search_entry.focus_set())
-        self.search_var.trace_add("write", lambda *_: (
+        if getattr(self, "_search_trace", None):
+            self.search_var.trace_remove("write", self._search_trace)
+        self._search_trace = self.search_var.trace_add("write", lambda *_: (
             self._update_search_hint(), self._on_view_changed(debounce=True)))
         self.search_entry.bind("<FocusIn>", lambda e: self._update_search_hint())
         self.search_entry.bind("<FocusOut>", lambda e: self._update_search_hint())
@@ -891,7 +914,6 @@ class CarTracker(tk.Tk):
             "added": adv["added"],
             "sort_col": self.sort_col,
             "sort_reverse": self.sort_reverse,
-            "hidden": sorted(getattr(self, "hidden_cols", set())),
         }
 
     def _save_view(self):
@@ -907,6 +929,9 @@ class CarTracker(tk.Tk):
         v = views.get(game) if isinstance(views, dict) else None
         v = v if isinstance(v, dict) else {}
         adv = v.get("adv") if isinstance(v.get("adv"), dict) else {}
+        # a view can come from another device through sync: only strings count
+        v = {k: x for k, x in v.items() if isinstance(x, (str, bool)) or x is None}
+        adv = {k: x for k, x in adv.items() if isinstance(x, str)}
         self._loading_view = True
         try:
             self._reset_advanced()
@@ -931,12 +956,12 @@ class CarTracker(tk.Tk):
             put(self.tag_combo, {"__any__": ANY_TAG, "__none__": NO_TAG}.get(tag, tag))
             put(self.added_combo, self._added_label.get(v.get("added", "All"), ALL))
             self.sort_col = v.get("sort_col") or None
-            if self.sort_col == "added" and not self.gd.seasons:
+            if self.sort_col not in self._all_columns():
                 self.sort_col = None
             self.sort_reverse = bool(v.get("sort_reverse", False))
-            hidden = v.get("hidden")
-            self.hidden_cols = {c for c in hidden if isinstance(c, str) and c != "Car Name"} \
-                if isinstance(hidden, list) else set()
+            self._load_hidden(game)
+            if self.sort_col in self.hidden_cols:
+                self.sort_col, self.sort_reverse = None, False
             self._apply_columns()
         finally:
             self._loading_view = False
@@ -1113,6 +1138,7 @@ class CarTracker(tk.Tk):
                 menu.tk_popup(event.x_root, event.y_root)
             finally:
                 menu.grab_release()
+                self.after_idle(menu.destroy)
             return "break"
         row = self.tree.identify_row(event.y)
         if row and row not in self.tree.selection():
@@ -1160,6 +1186,7 @@ class CarTracker(tk.Tk):
             menu.tk_popup(event.x_root, event.y_root)
         finally:
             menu.grab_release()
+            self.after_idle(menu.destroy)
         return "break"
 
     def _copy_names(self, ids):
@@ -1372,6 +1399,10 @@ class CarTracker(tk.Tk):
         for key in ("minimize_to_tray", "close_to_tray", "start_minimized"):
             if key in values:
                 self.settings[key] = bool(values[key])
+        if isinstance(values.get("columns"), dict):
+            self.settings["columns"] = values["columns"]
+            if not isinstance(values.get("view"), dict):
+                self._apply_view(self.active_game)
         if isinstance(values.get("view"), dict):
             self.settings["view"] = values["view"]
             self._apply_view(self.active_game)
@@ -2119,13 +2150,28 @@ class CarTracker(tk.Tk):
             except (tk.TclError, ValueError):
                 pass
             self._save_after = None
-        steps = (self._save_on_quit, self.web.stop, self._final_sync, self.tray.stop)
+        steps = (self._drain_synced_settings, self._save_on_quit, self.withdraw,
+                 self.web.stop, self._final_sync, self.tray.stop)
         for step in steps:
             try:
                 step()
             except Exception:  # pylint: disable=broad-exception-caught
                 pass
         self.destroy()
+
+    def _drain_synced_settings(self):
+        """Apply preferences the sync thread queued but the Tk loop hasn't run yet,
+        so the final sync doesn't push the old local values back over them."""
+        while True:
+            try:
+                event = self._tray_events.get_nowait()
+            except queue.Empty:
+                return
+            if isinstance(event, tuple) and event[0] == "settings":
+                try:
+                    self._apply_synced_settings(event[1])
+                except Exception:  # pylint: disable=broad-exception-caught
+                    pass
 
     def _save_on_quit(self):
         self.settings.setdefault("view", {})[self.active_game] = self._capture_view()

@@ -7,6 +7,7 @@ import os
 import re
 import sys
 import json
+import tempfile
 import shutil
 import time
 import threading
@@ -34,6 +35,7 @@ PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # with configure(): where the bundled data lives and where user data is saved.
 _RESOURCE_ROOT = None
 _DATA_DIR = None
+_FROZEN_DIR = None      # cached choice of user-data folder for the .exe
 
 
 def configure(data_dir=None, resource_root=None):
@@ -62,12 +64,36 @@ def resource_path(relative):
     return os.path.join(PROJECT_ROOT, relative)
 
 
+def _writable(folder):
+    try:
+        fd, tmp = tempfile.mkstemp(prefix=".write-test-", dir=folder)
+        os.close(fd)
+        os.remove(tmp)
+        return True
+    except OSError:
+        return False
+
+
 def app_dir():
-    """Folder for user data: next to the .exe when frozen, else the project root."""
+    """Folder for user data: next to the .exe when frozen, else the project root.
+    When the .exe sits in a folder it can't write to (Program Files, a protected
+    folder), the data goes to %LOCALAPPDATA%\\Forza Car Tracker instead."""
+    global _FROZEN_DIR  # pylint: disable=global-statement
     if _DATA_DIR:
         return _DATA_DIR
     if getattr(sys, "frozen", False):
-        return os.path.dirname(sys.executable)
+        if _FROZEN_DIR is None:
+            folder = os.path.dirname(sys.executable)
+            if not _writable(folder):
+                alt = os.path.join(os.environ.get("LOCALAPPDATA") or os.path.expanduser("~"),
+                                   "Forza Car Tracker")
+                try:
+                    os.makedirs(alt, exist_ok=True)
+                    folder = alt
+                except OSError:
+                    pass
+            _FROZEN_DIR = folder
+        return _FROZEN_DIR
     return PROJECT_ROOT
 
 
@@ -199,8 +225,13 @@ def load_settings():
 
 
 def save_settings(settings):
-    """Persist the settings dict (theme, window, saved views...) to disk."""
-    _write_json(SETTINGS_FILE, settings)
+    """Persist the settings dict (theme, window, saved views...) to disk.
+    A failed write only loses preferences, so it never stops the caller."""
+    try:
+        _write_json(SETTINGS_FILE, settings)
+        return True
+    except OSError:
+        return False
 
 
 def parse_class(text):

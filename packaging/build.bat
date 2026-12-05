@@ -27,7 +27,8 @@ echo ============================================================
 echo  Done! Your program is here:
 echo     dist\Forza Car Tracker.exe
 echo ============================================================
-echo  (owned_cars.json and settings.json will be created next to
-echo   the .exe when you run it - that is where your progress is saved.)
+echo  (owned_fh6.json, tags_fh6.json, settings.json and web_access.json
+echo   are created next to the .exe when you run it - that is where your
+echo   progress is saved.)
 echo.
 pause

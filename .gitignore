@@ -16,6 +16,13 @@ dist/
 owned_*.json
 tags_*.json
 settings.json
+# web access code and signed-in devices, sync token and state, sync backups
+web_access.json
+changes_*.json
+cloud_sync.json
+backups/
+*.corrupt-*
+*.tmp
 
 # Lint / test caches
 .pytest_cache/

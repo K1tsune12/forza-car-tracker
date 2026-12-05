@@ -8,6 +8,48 @@
   "Collection",
   "Add-Ons"
  ],
+ "seasons": [
+  {
+   "name": "Launch",
+   "title": "Base game",
+   "start": "2026-05"
+  },
+  {
+   "name": "Series 3",
+   "title": "Italian Exotics",
+   "start": "2026-07"
+  },
+  {
+   "name": "Series 4",
+   "title": "Horizon Mascot Party",
+   "start": "2026-08"
+  },
+  {
+   "name": "Series 5",
+   "title": "British Automotive",
+   "start": "2026-09"
+  },
+  {
+   "name": "Series 6",
+   "title": "Horizon Meets",
+   "start": "2026-10"
+  },
+  {
+   "name": "Series 7",
+   "title": "City Life",
+   "start": "2026-11"
+  },
+  {
+   "name": "Series 8",
+   "title": "Horizon Holidays",
+   "start": "2026-12"
+  },
+  {
+   "name": "Series 9",
+   "title": "Legendary Explorers",
+   "start": "2026-12"
+  }
+ ],
  "cars": [
   {
    "Make": "Abarth",
@@ -16,7 +58,8 @@
    "Car Class": "100 D",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Abarth",
@@ -25,7 +68,8 @@
    "Car Class": "399 D",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Abarth",
@@ -34,7 +78,8 @@
    "Car Class": "540 B",
    "Country": "Italy",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Abarth",
@@ -43,7 +88,8 @@
    "Car Class": "450 C",
    "Country": "Italy",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 3"
   },
   {
    "Make": "Acura",
@@ -52,7 +98,8 @@
    "Car Class": "471 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Acura",
@@ -61,7 +108,8 @@
    "Car Class": "462 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Acura",
@@ -70,7 +118,8 @@
    "Car Class": "734 S1",
    "Country": "USA",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Acura",
@@ -79,7 +128,8 @@
    "Car Class": "484 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Alfa Romeo",
@@ -88,7 +138,8 @@
    "Car Class": "379 D",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Alfa Romeo",
@@ -97,7 +148,8 @@
    "Car Class": "532 B",
    "Country": "Italy",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Alfa Romeo",
@@ -106,7 +158,8 @@
    "Car Class": "593 B",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Alfa Romeo",
@@ -115,7 +168,8 @@
    "Car Class": "696 A",
    "Country": "Italy",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 4"
   },
   {
    "Make": "Alfa Romeo",
@@ -124,7 +178,8 @@
    "Car Class": "978 R",
    "Country": "Italy",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Italian Passion Car Pack"
+   "Add-Ons": "Italian Passion Car Pack",
+   "Added": "Launch"
   },
   {
    "Make": "Alfa Romeo",
@@ -133,7 +188,8 @@
    "Car Class": "439 C",
    "Country": "Italy",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Alfa Romeo",
@@ -142,7 +198,8 @@
    "Car Class": "635 A",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Alfa Romeo",
@@ -151,7 +208,8 @@
    "Car Class": "498 C",
    "Country": "Italy",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 7"
   },
   {
    "Make": "Alfa Romeo",
@@ -160,7 +218,8 @@
    "Car Class": "644 A",
    "Country": "Italy",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Alfa Romeo",
@@ -169,16 +228,18 @@
    "Car Class": "667 A",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Alfa Romeo",
    "Car Name": "2021 Alfa Romeo Giulia GTAm",
    "Car Type": "Modern Super Saloons",
-   "Car Class": "717 S1",
+   "Car Class": "711 S1",
    "Country": "Italy",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Italian Passion Car Pack"
+   "Add-Ons": "Italian Passion Car Pack",
+   "Added": "Launch"
   },
   {
    "Make": "Alumicraft",
@@ -187,7 +248,8 @@
    "Car Class": "532 B",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Alumicraft",
@@ -196,7 +258,8 @@
    "Car Class": "571 B",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Alumicraft",
@@ -205,7 +268,8 @@
    "Car Class": "485 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "AMG Transport Dynamics",
@@ -214,7 +278,8 @@
    "Car Class": "663 A",
    "Country": "USA",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Apollo",
@@ -223,7 +288,8 @@
    "Car Class": "916 R",
    "Country": "Germany",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ariel",
@@ -232,7 +298,8 @@
    "Car Class": "825 S2",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ariel",
@@ -241,7 +308,8 @@
    "Car Class": "601 A",
    "Country": "UK",
    "Collection": "Autoshow, Collection Journal, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Aston Martin",
@@ -250,7 +318,8 @@
    "Car Class": "416 C",
    "Country": "UK",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Aston Martin",
@@ -259,7 +328,8 @@
    "Car Class": "566 B",
    "Country": "UK",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 3"
   },
   {
    "Make": "Aston Martin",
@@ -268,7 +338,8 @@
    "Car Class": "884 S2",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin, Loyalty",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Aston Martin",
@@ -277,7 +348,8 @@
    "Car Class": "679 A",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Aston Martin",
@@ -286,7 +358,8 @@
    "Car Class": "898 S2",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Aston Martin",
@@ -295,7 +368,8 @@
    "Car Class": "736 S1",
    "Country": "UK",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Aston Martin",
@@ -304,7 +378,8 @@
    "Car Class": "960 R",
    "Country": "UK",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Aston Martin",
@@ -313,7 +388,8 @@
    "Car Class": "696 A",
    "Country": "UK",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Aston Martin",
@@ -322,7 +398,8 @@
    "Car Class": "618 A",
    "Country": "UK",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Aston Martin",
@@ -331,7 +408,8 @@
    "Car Class": "989 R",
    "Country": "UK",
    "Collection": "Autoshow, Collection Journal, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Aston Martin",
@@ -340,7 +418,8 @@
    "Car Class": "924 R",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -349,7 +428,8 @@
    "Car Class": "526 B",
    "Country": "Germany",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -358,7 +438,8 @@
    "Car Class": "726 S1",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -367,7 +448,8 @@
    "Car Class": "544 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -376,7 +458,8 @@
    "Car Class": "556 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -385,7 +468,8 @@
    "Car Class": "593 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -394,7 +478,8 @@
    "Car Class": "810 S2",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -403,7 +488,8 @@
    "Car Class": "598 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -412,7 +498,8 @@
    "Car Class": "593 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -421,7 +508,8 @@
    "Car Class": "565 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -430,7 +518,8 @@
    "Car Class": "613 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -439,7 +528,8 @@
    "Car Class": "694 A",
    "Country": "Germany",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -448,7 +538,8 @@
    "Car Class": "607 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -457,7 +548,8 @@
    "Car Class": "619 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -466,7 +558,8 @@
    "Car Class": "640 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -475,7 +568,8 @@
    "Car Class": "527 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -484,7 +578,8 @@
    "Car Class": "731 S1",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -493,7 +588,8 @@
    "Car Class": "637 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -502,7 +598,8 @@
    "Car Class": "738 S1",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -511,7 +608,8 @@
    "Car Class": "617 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -520,7 +618,8 @@
    "Car Class": "650 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -529,7 +628,8 @@
    "Car Class": "655 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -538,7 +638,8 @@
    "Car Class": "677 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Audi",
@@ -547,7 +648,8 @@
    "Car Class": "769 S1",
    "Country": "Germany",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Launch"
   },
   {
    "Make": "Austin-Healey",
@@ -556,7 +658,8 @@
    "Car Class": "352 D",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Autozam",
@@ -565,7 +668,8 @@
    "Car Class": "342 D",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BAC",
@@ -574,7 +678,8 @@
    "Car Class": "766 S1",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Bentley",
@@ -583,7 +688,8 @@
    "Car Class": "612 A",
    "Country": "UK",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Bentley",
@@ -592,16 +698,18 @@
    "Car Class": "649 A",
    "Country": "UK",
    "Collection": "Autoshow, Collection Journal, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Bentley",
    "Car Name": "2025 Bentley Continental GT Speed",
-   "Car Type": "GT Cars",
-   "Car Class": "665 A",
+   "Car Type": "Super GT",
+   "Car Class": "699 A",
    "Country": "UK",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 5"
   },
   {
    "Make": "BMW",
@@ -610,7 +718,8 @@
    "Car Class": "100 D",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -619,7 +728,8 @@
    "Car Class": "424 C",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -627,8 +737,9 @@
    "Car Type": "Retro Supercars",
    "Car Class": "510 B",
    "Country": "Germany",
-   "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Collection": "Treasure Cars",
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -637,7 +748,8 @@
    "Car Class": "474 C",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -646,7 +758,8 @@
    "Car Class": "470 C",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -655,7 +768,8 @@
    "Car Class": "493 C",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -664,7 +778,8 @@
    "Car Class": "516 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -673,7 +788,8 @@
    "Car Class": "549 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -682,7 +798,8 @@
    "Car Class": "580 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -691,7 +808,8 @@
    "Car Class": "554 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -700,7 +818,8 @@
    "Car Class": "608 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -709,7 +828,8 @@
    "Car Class": "579 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -718,7 +838,8 @@
    "Car Class": "595 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -727,7 +848,8 @@
    "Car Class": "678 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -736,7 +858,8 @@
    "Car Class": "546 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -745,7 +868,8 @@
    "Car Class": "652 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -754,7 +878,8 @@
    "Car Class": "679 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -763,7 +888,8 @@
    "Car Class": "665 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -772,7 +898,8 @@
    "Car Class": "711 S1",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -781,7 +908,8 @@
    "Car Class": "634 A",
    "Country": "Germany",
    "Collection": "Autoshow, Collection Journal, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -790,7 +918,8 @@
    "Car Class": "656 A",
    "Country": "Germany",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -799,7 +928,8 @@
    "Car Class": "684 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -808,7 +938,8 @@
    "Car Class": "666 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -817,7 +948,8 @@
    "Car Class": "800 S1",
    "Country": "Germany",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Welcome Pack"
+   "Add-Ons": "Welcome Pack",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -826,7 +958,8 @@
    "Car Class": "595 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -835,7 +968,8 @@
    "Car Class": "731 S1",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -844,7 +978,8 @@
    "Car Class": "647 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -853,7 +988,8 @@
    "Car Class": "700 A",
    "Country": "Germany",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -862,7 +998,8 @@
    "Car Class": "672 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "BMW",
@@ -871,7 +1008,8 @@
    "Car Class": "733 S1",
    "Country": "Germany",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 6"
   },
   {
    "Make": "Buick",
@@ -880,7 +1018,8 @@
    "Car Class": "454 C",
    "Country": "USA",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Cadillac",
@@ -889,7 +1028,8 @@
    "Car Class": "381 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Cadillac",
@@ -898,7 +1038,8 @@
    "Car Class": "601 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Cadillac",
@@ -907,7 +1048,8 @@
    "Car Class": "648 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Cadillac",
@@ -916,7 +1058,8 @@
    "Car Class": "650 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Cadillac",
@@ -925,7 +1068,8 @@
    "Car Class": "701 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Can-Am",
@@ -934,7 +1078,8 @@
    "Car Class": "568 B",
    "Country": "Canada",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Casey Currie Motorsports",
@@ -943,7 +1088,8 @@
    "Car Class": "641 A",
    "Country": "USA",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -952,7 +1098,8 @@
    "Car Class": "270 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -961,7 +1108,8 @@
    "Car Class": "221 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -970,7 +1118,8 @@
    "Car Class": "320 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -979,7 +1128,8 @@
    "Car Class": "428 C",
    "Country": "USA",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -988,7 +1138,8 @@
    "Car Class": "427 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -997,7 +1148,8 @@
    "Car Class": "510 B",
    "Country": "USA",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1006,7 +1158,8 @@
    "Car Class": "471 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1015,7 +1168,8 @@
    "Car Class": "431 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1024,7 +1178,8 @@
    "Car Class": "430 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1033,7 +1188,8 @@
    "Car Class": "424 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1042,7 +1198,8 @@
    "Car Class": "497 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1051,7 +1208,8 @@
    "Car Class": "430 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1060,7 +1218,8 @@
    "Car Class": "268 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1069,7 +1228,8 @@
    "Car Class": "364 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1078,7 +1238,8 @@
    "Car Class": "282 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1087,7 +1248,8 @@
    "Car Class": "576 B",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1096,7 +1258,8 @@
    "Car Class": "407 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1105,7 +1268,8 @@
    "Car Class": "602 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1114,7 +1278,8 @@
    "Car Class": "712 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1123,7 +1288,8 @@
    "Car Class": "695 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1132,7 +1298,8 @@
    "Car Class": "755 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1141,7 +1308,8 @@
    "Car Class": "727 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1150,7 +1318,8 @@
    "Car Class": "728 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1159,7 +1328,8 @@
    "Car Class": "778 S1",
    "Country": "USA",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1168,7 +1338,8 @@
    "Car Class": "700 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1177,7 +1348,8 @@
    "Car Class": "449 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1186,7 +1358,8 @@
    "Car Class": "763 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Chevrolet",
@@ -1195,7 +1368,8 @@
    "Car Class": "718 S1",
    "Country": "USA",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 4"
   },
   {
    "Make": "Chevrolet",
@@ -1204,7 +1378,8 @@
    "Car Class": "737 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin, Loyalty",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Citroën",
@@ -1212,8 +1387,9 @@
    "Car Type": "Cult Cars",
    "Car Class": "100 D",
    "Country": "France",
-   "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Collection": "Treasure Cars",
+   "Add-Ons": "",
+   "Added": "Series 6"
   },
   {
    "Make": "Citroën",
@@ -1222,7 +1398,18 @@
    "Car Class": "100 D",
    "Country": "France",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 7"
+  },
+  {
+   "Make": "Datsun",
+   "Car Name": "1964 Datsun Baby",
+   "Car Type": "Cult Cars",
+   "Car Class": "100 D",
+   "Country": "Japan",
+   "Collection": "Treasure Cars",
+   "Add-Ons": "",
+   "Added": "Series 9"
   },
   {
    "Make": "Datsun",
@@ -1231,7 +1418,8 @@
    "Car Class": "323 D",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Datsun",
@@ -1240,7 +1428,18 @@
    "Car Class": "143 D",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
+  },
+  {
+   "Make": "Datsun",
+   "Car Name": "1971 Datsun #46 V-Sport 1600 WTAC",
+   "Car Type": "Extreme Track Toys",
+   "Car Class": "835 S2",
+   "Country": "Japan",
+   "Collection": "Seasonal",
+   "Add-Ons": "",
+   "Added": "Series 8"
   },
   {
    "Make": "Datsun",
@@ -1249,7 +1448,8 @@
    "Car Class": "951 R",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Launch"
   },
   {
    "Make": "Datsun",
@@ -1258,16 +1458,18 @@
    "Car Class": "538 B",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 6"
   },
   {
    "Make": "De Tomaso",
    "Car Name": "1984 De Tomaso Pantera GT5",
    "Car Type": "Retro Supercars",
-   "Car Class": "450 C",
+   "Car Class": "562 B",
    "Country": "Italy",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 3"
   },
   {
    "Make": "DeBerti",
@@ -1276,7 +1478,8 @@
    "Car Class": "645 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "DeBerti",
@@ -1285,7 +1488,8 @@
    "Car Class": "707 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "DeBerti",
@@ -1294,7 +1498,8 @@
    "Car Class": "733 S1",
    "Country": "USA",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 6"
   },
   {
    "Make": "DeBerti",
@@ -1303,7 +1508,8 @@
    "Car Class": "548 B",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "DeBerti",
@@ -1312,7 +1518,8 @@
    "Car Class": "717 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "DeLorean",
@@ -1321,7 +1528,8 @@
    "Car Class": "357 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Dodge",
@@ -1330,7 +1538,8 @@
    "Car Class": "540 B",
    "Country": "USA",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Dodge",
@@ -1339,7 +1548,8 @@
    "Car Class": "479 C",
    "Country": "USA",
    "Collection": "Autoshow, Collection Journal, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Dodge",
@@ -1347,8 +1557,9 @@
    "Car Type": "Classic Muscle",
    "Car Class": "417 C",
    "Country": "USA",
-   "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Collection": "Treasure Cars",
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Dodge",
@@ -1357,7 +1568,8 @@
    "Car Class": "443 C",
    "Country": "USA",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Dodge",
@@ -1366,7 +1578,8 @@
    "Car Class": "455 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Dodge",
@@ -1375,7 +1588,8 @@
    "Car Class": "598 B",
    "Country": "USA",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Dodge",
@@ -1384,7 +1598,8 @@
    "Car Class": "700 A",
    "Country": "USA",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "VIP"
+   "Add-Ons": "VIP",
+   "Added": "Launch"
   },
   {
    "Make": "Dodge",
@@ -1393,7 +1608,8 @@
    "Car Class": "547 B",
    "Country": "USA",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Dodge",
@@ -1402,7 +1618,8 @@
    "Car Class": "735 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Dodge",
@@ -1411,7 +1628,8 @@
    "Car Class": "631 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Dodge",
@@ -1420,7 +1638,8 @@
    "Car Class": "637 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Dodge",
@@ -1429,7 +1648,8 @@
    "Car Class": "786 S1",
    "Country": "USA",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Dodge",
@@ -1438,7 +1658,8 @@
    "Car Class": "678 A",
    "Country": "USA",
    "Collection": "Autoshow, Collection Journal, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Dodge",
@@ -1447,7 +1668,8 @@
    "Car Class": "628 A",
    "Country": "USA",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Dodge",
@@ -1456,7 +1678,8 @@
    "Car Class": "695 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Dodge",
@@ -1465,7 +1688,8 @@
    "Car Class": "683 A",
    "Country": "USA",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 5"
   },
   {
    "Make": "Eunos",
@@ -1474,7 +1698,8 @@
    "Car Class": "487 C",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 6"
   },
   {
    "Make": "Exomotive",
@@ -1483,7 +1708,8 @@
    "Car Class": "841 S2",
    "Country": "USA",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 4"
   },
   {
    "Make": "Ferrari",
@@ -1492,7 +1718,8 @@
    "Car Class": "475 C",
    "Country": "Italy",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1501,7 +1728,8 @@
    "Car Class": "494 C",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1510,16 +1738,18 @@
    "Car Class": "684 A",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
    "Car Name": "1967 Ferrari 275 GTB4 Spider",
    "Car Type": "Rare Classics",
-   "Car Class": "490 C",
+   "Car Class": "579 B",
    "Country": "Italy",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Italian Passion Car Pack"
+   "Add-Ons": "Italian Passion Car Pack",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1528,7 +1758,8 @@
    "Car Class": "428 C",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1537,7 +1768,8 @@
    "Car Class": "774 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1546,7 +1778,8 @@
    "Car Class": "643 A",
    "Country": "Italy",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1555,7 +1788,8 @@
    "Car Class": "678 A",
    "Country": "Italy",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1564,7 +1798,8 @@
    "Car Class": "948 R",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1573,7 +1808,8 @@
    "Car Class": "615 A",
    "Country": "Italy",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1582,7 +1818,8 @@
    "Car Class": "588 B",
    "Country": "Italy",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1591,7 +1828,8 @@
    "Car Class": "678 A",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1600,7 +1838,8 @@
    "Car Class": "949 R",
    "Country": "Italy",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1609,7 +1848,8 @@
    "Car Class": "755 S1",
    "Country": "Italy",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1618,7 +1858,8 @@
    "Car Class": "900 S2",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1627,7 +1868,8 @@
    "Car Class": "702 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1636,7 +1878,8 @@
    "Car Class": "721 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1645,7 +1888,8 @@
    "Car Class": "840 S2",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1654,7 +1898,8 @@
    "Car Class": "894 S2",
    "Country": "Italy",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1663,7 +1908,8 @@
    "Car Class": "768 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1672,7 +1918,8 @@
    "Car Class": "857 S2",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1681,7 +1928,8 @@
    "Car Class": "936 R",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1690,7 +1938,8 @@
    "Car Class": "770 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1699,7 +1948,8 @@
    "Car Class": "788 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1708,7 +1958,8 @@
    "Car Class": "780 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1717,7 +1968,8 @@
    "Car Class": "772 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1726,7 +1978,8 @@
    "Car Class": "800 S1",
    "Country": "Italy",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Preorder Bonus"
+   "Add-Ons": "Preorder Bonus",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1735,7 +1988,8 @@
    "Car Class": "957 R",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1744,7 +1998,8 @@
    "Car Class": "998 R",
    "Country": "Italy",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Welcome Pack"
+   "Add-Ons": "Welcome Pack",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1753,7 +2008,8 @@
    "Car Class": "714 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1762,7 +2018,8 @@
    "Car Class": "803 S2",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1771,7 +2028,8 @@
    "Car Class": "802 S2",
    "Country": "Italy",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1780,7 +2038,8 @@
    "Car Class": "773 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1789,7 +2048,8 @@
    "Car Class": "735 S1",
    "Country": "Italy",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1798,7 +2058,8 @@
    "Car Class": "851 S2",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1807,7 +2068,8 @@
    "Car Class": "811 S2",
    "Country": "Italy",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ferrari",
@@ -1816,16 +2078,18 @@
    "Car Class": "713 S1",
    "Country": "Italy",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 6"
   },
   {
    "Make": "Ferrari",
    "Car Name": "2025 Ferrari F80",
    "Car Type": "Hypercars",
-   "Car Class": "920 R",
+   "Car Class": "916 R",
    "Country": "Italy",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Italian Passion Car Pack"
+   "Add-Ons": "Italian Passion Car Pack",
+   "Added": "Launch"
   },
   {
    "Make": "Fiat",
@@ -1834,7 +2098,8 @@
    "Car Class": "141 D",
    "Country": "Italy",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 7"
   },
   {
    "Make": "Ford",
@@ -1843,7 +2108,8 @@
    "Car Class": "100 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -1852,7 +2118,8 @@
    "Car Class": "332 D",
    "Country": "USA",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 4"
   },
   {
    "Make": "Ford",
@@ -1861,7 +2128,8 @@
    "Car Class": "388 D",
    "Country": "USA",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -1870,7 +2138,8 @@
    "Car Class": "666 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -1879,7 +2148,8 @@
    "Car Class": "394 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -1888,7 +2158,8 @@
    "Car Class": "700 A",
    "Country": "USA",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -1897,7 +2168,8 @@
    "Car Class": "468 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -1906,7 +2178,8 @@
    "Car Class": "394 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -1915,7 +2188,8 @@
    "Car Class": "422 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -1924,7 +2198,8 @@
    "Car Class": "544 B",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -1933,7 +2208,8 @@
    "Car Class": "710 S1",
    "Country": "USA",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -1942,7 +2218,8 @@
    "Car Class": "263 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -1951,7 +2228,8 @@
    "Car Class": "850 S2",
    "Country": "USA",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -1960,7 +2238,8 @@
    "Car Class": "484 C",
    "Country": "USA",
    "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -1969,7 +2248,8 @@
    "Car Class": "456 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -1978,7 +2258,8 @@
    "Car Class": "432 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -1987,7 +2268,8 @@
    "Car Class": "740 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -1996,7 +2278,8 @@
    "Car Class": "401 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2005,7 +2288,8 @@
    "Car Class": "528 B",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2014,7 +2298,8 @@
    "Car Class": "639 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2023,7 +2308,8 @@
    "Car Class": "474 C",
    "Country": "USA",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2032,7 +2318,8 @@
    "Car Class": "484 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2040,8 +2327,9 @@
    "Car Type": "Retro Supercars",
    "Car Class": "676 A",
    "Country": "USA",
-   "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Collection": "Treasure Cars",
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2050,7 +2338,8 @@
    "Car Class": "551 B",
    "Country": "USA",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2059,7 +2348,18 @@
    "Car Class": "354 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
+  },
+  {
+   "Make": "Ford",
+   "Car Name": "2011 Ford F-150 SVT Raptor",
+   "Car Type": "Pickups & 4x4's",
+   "Car Class": "480 C",
+   "Country": "USA",
+   "Collection": "Seasonal",
+   "Add-Ons": "",
+   "Added": "Series 8"
   },
   {
    "Make": "Ford",
@@ -2068,7 +2368,8 @@
    "Car Class": "235 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2077,7 +2378,8 @@
    "Car Class": "647 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2086,7 +2388,8 @@
    "Car Class": "613 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2095,7 +2398,8 @@
    "Car Class": "563 B",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2104,7 +2408,8 @@
    "Car Class": "530 B",
    "Country": "USA",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2113,7 +2418,8 @@
    "Car Class": "721 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2122,7 +2428,8 @@
    "Car Class": "772 S1",
    "Country": "USA",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2131,7 +2438,8 @@
    "Car Class": "644 A",
    "Country": "USA",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2140,7 +2448,8 @@
    "Car Class": "588 B",
    "Country": "USA",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2149,7 +2458,8 @@
    "Car Class": "757 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2158,7 +2468,8 @@
    "Car Class": "707 S1",
    "Country": "USA",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2167,7 +2478,8 @@
    "Car Class": "648 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2176,7 +2488,8 @@
    "Car Class": "441 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2185,7 +2498,8 @@
    "Car Class": "734 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2194,7 +2508,8 @@
    "Car Class": "379 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2203,7 +2518,8 @@
    "Car Class": "700 A",
    "Country": "USA",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2212,7 +2528,8 @@
    "Car Class": "473 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2221,7 +2538,8 @@
    "Car Class": "500 C",
    "Country": "USA",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2230,7 +2548,8 @@
    "Car Class": "594 B",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2239,7 +2558,8 @@
    "Car Class": "919 R",
    "Country": "USA",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2248,7 +2568,8 @@
    "Car Class": "536 B",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2257,7 +2578,8 @@
    "Car Class": "600 B",
    "Country": "USA",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Welcome Pack"
+   "Add-Ons": "Welcome Pack",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2266,7 +2588,8 @@
    "Car Class": "500 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2275,7 +2598,8 @@
    "Car Class": "669 A",
    "Country": "USA",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2284,7 +2608,8 @@
    "Car Class": "628 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ford",
@@ -2293,7 +2618,8 @@
    "Car Class": "781 S1",
    "Country": "USA",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 7"
   },
   {
    "Make": "Formula Drift",
@@ -2302,7 +2628,8 @@
    "Car Class": "726 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Formula Drift",
@@ -2311,7 +2638,8 @@
    "Car Class": "759 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Formula Drift",
@@ -2320,7 +2648,8 @@
    "Car Class": "748 S1",
    "Country": "USA",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Formula Drift",
@@ -2329,7 +2658,8 @@
    "Car Class": "748 S1",
    "Country": "USA",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Formula Drift",
@@ -2338,7 +2668,8 @@
    "Car Class": "767 S1",
    "Country": "USA",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Formula Drift",
@@ -2347,7 +2678,8 @@
    "Car Class": "737 S1",
    "Country": "USA",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Formula Drift",
@@ -2356,7 +2688,8 @@
    "Car Class": "760 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Formula Drift",
@@ -2365,7 +2698,8 @@
    "Car Class": "739 S1",
    "Country": "USA",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Formula Drift",
@@ -2374,7 +2708,8 @@
    "Car Class": "710 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Formula Drift",
@@ -2383,7 +2718,8 @@
    "Car Class": "754 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Formula Drift",
@@ -2392,7 +2728,8 @@
    "Car Class": "779 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Formula Drift",
@@ -2401,7 +2738,8 @@
    "Car Class": "748 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Formula Drift",
@@ -2410,7 +2748,8 @@
    "Car Class": "783 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Funco Motorsports",
@@ -2419,16 +2758,18 @@
    "Car Class": "752 S1",
    "Country": "USA",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ginetta",
    "Car Name": "2019 Ginetta G40 Junior",
    "Car Type": "Track Toys",
-   "Car Class": "520 B",
+   "Car Class": "560 B",
    "Country": "UK",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 5"
   },
   {
    "Make": "GMC",
@@ -2437,7 +2778,8 @@
    "Car Class": "416 C",
    "Country": "USA",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "GMC",
@@ -2446,7 +2788,8 @@
    "Car Class": "446 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "GMC",
@@ -2455,7 +2798,8 @@
    "Car Class": "435 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "GMC",
@@ -2464,7 +2808,8 @@
    "Car Class": "610 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Gordon Murray Automotive",
@@ -2473,7 +2818,8 @@
    "Car Class": "871 S2",
    "Country": "UK",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "GR",
@@ -2482,7 +2828,8 @@
    "Car Class": "771 S1",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Hennessey",
@@ -2491,7 +2838,8 @@
    "Car Class": "845 S2",
    "Country": "USA",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Hennessey",
@@ -2500,7 +2848,8 @@
    "Car Class": "520 B",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Hennessey",
@@ -2509,7 +2858,8 @@
    "Car Class": "870 S2",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Hillman",
@@ -2518,7 +2868,8 @@
    "Car Class": "244 D",
    "Country": "UK",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 7"
   },
   {
    "Make": "Holden",
@@ -2527,7 +2878,8 @@
    "Car Class": "366 D",
    "Country": "Australia",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 6"
   },
   {
    "Make": "Holden",
@@ -2536,7 +2888,8 @@
    "Car Class": "413 C",
    "Country": "Australia",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2545,7 +2898,8 @@
    "Car Class": "100 D",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 4"
   },
   {
    "Make": "Honda",
@@ -2554,7 +2908,8 @@
    "Car Class": "134 D",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2563,7 +2918,8 @@
    "Car Class": "100 D",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 3"
   },
   {
    "Make": "Honda",
@@ -2572,7 +2928,8 @@
    "Car Class": "254 D",
    "Country": "Japan",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2581,7 +2938,8 @@
    "Car Class": "203 D",
    "Country": "Japan",
    "Collection": "Autoshow, Collection Journal, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2590,7 +2948,8 @@
    "Car Class": "390 D",
    "Country": "Japan",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2599,7 +2958,8 @@
    "Car Class": "253 D",
    "Country": "Japan",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2608,7 +2968,8 @@
    "Car Class": "877 S2",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Time Attack Car Pack"
+   "Add-Ons": "Time Attack Car Pack",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2617,7 +2978,8 @@
    "Car Class": "283 D",
    "Country": "Japan",
    "Collection": "Autoshow, Collection Journal, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2626,7 +2988,8 @@
    "Car Class": "465 C",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2635,7 +2998,8 @@
    "Car Class": "913 R",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Time Attack Car Pack"
+   "Add-Ons": "Time Attack Car Pack",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2644,7 +3008,8 @@
    "Car Class": "572 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2653,7 +3018,8 @@
    "Car Class": "100 D",
    "Country": "Japan",
    "Collection": "Autoshow, Collection Journal, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2662,7 +3028,8 @@
    "Car Class": "410 C",
    "Country": "Japan",
    "Collection": "Autoshow, Collection Journal, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2671,7 +3038,8 @@
    "Car Class": "430 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2680,7 +3048,8 @@
    "Car Class": "455 C",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 6"
   },
   {
    "Make": "Honda",
@@ -2689,7 +3058,8 @@
    "Car Class": "860 S2",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Time Attack Car Pack"
+   "Add-Ons": "Time Attack Car Pack",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2698,7 +3068,8 @@
    "Car Class": "503 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2707,7 +3078,8 @@
    "Car Class": "888 S2",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Time Attack Car Pack"
+   "Add-Ons": "Time Attack Car Pack",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2716,7 +3088,8 @@
    "Car Class": "480 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2725,7 +3098,8 @@
    "Car Class": "570 B",
    "Country": "Japan",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2734,7 +3108,8 @@
    "Car Class": "608 A",
    "Country": "Japan",
    "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2743,7 +3118,8 @@
    "Car Class": "454 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2752,7 +3128,8 @@
    "Car Class": "514 B",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2761,7 +3138,8 @@
    "Car Class": "585 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2770,7 +3148,8 @@
    "Car Class": "580 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2779,7 +3158,8 @@
    "Car Class": "393 D",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 7"
   },
   {
    "Make": "Honda",
@@ -2788,7 +3168,8 @@
    "Car Class": "608 A",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2797,7 +3178,8 @@
    "Car Class": "398 D",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Honda",
@@ -2806,7 +3188,8 @@
    "Car Class": "620 A",
    "Country": "Japan",
    "Collection": "Autoshow, Collection Journal, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "HSV",
@@ -2815,7 +3198,8 @@
    "Car Class": "601 A",
    "Country": "Australia",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "HSV",
@@ -2824,7 +3208,8 @@
    "Car Class": "629 A",
    "Country": "Australia",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Hyundai",
@@ -2833,7 +3218,8 @@
    "Car Class": "532 B",
    "Country": "Korea",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Hyundai",
@@ -2842,7 +3228,8 @@
    "Car Class": "553 B",
    "Country": "Korea",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Hyundai",
@@ -2851,7 +3238,8 @@
    "Car Class": "564 B",
    "Country": "Korea",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Hyundai",
@@ -2860,7 +3248,8 @@
    "Car Class": "692 A",
    "Country": "Korea",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Hyundai",
@@ -2869,7 +3258,8 @@
    "Car Class": "657 A",
    "Country": "Korea",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Jaguar",
@@ -2878,7 +3268,8 @@
    "Car Class": "506 B",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Jaguar",
@@ -2887,7 +3278,8 @@
    "Car Class": "414 C",
    "Country": "UK",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Jaguar",
@@ -2896,25 +3288,28 @@
    "Car Class": "568 B",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Jaguar",
    "Car Name": "1990 Jaguar XJ-S",
-   "Car Type": "GT Cars",
-   "Car Class": "520 B",
+   "Car Type": "Cult Cars",
+   "Car Class": "491 C",
    "Country": "UK",
-   "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Collection": "Autoshow",
+   "Add-Ons": "",
+   "Added": "Series 5"
   },
   {
    "Make": "Jaguar",
    "Car Name": "1990 Jaguar XJ-S Forza Edition",
-   "Car Type": "GT Cars",
-   "Car Class": "700 A",
+   "Car Type": "Drift Cars",
+   "Car Class": "750 S1",
    "Country": "UK",
-   "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Collection": "Collection Journal",
+   "Add-Ons": "",
+   "Added": "Series 5"
   },
   {
    "Make": "Jaguar",
@@ -2923,7 +3318,8 @@
    "Car Class": "716 S1",
    "Country": "UK",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Jaguar",
@@ -2932,7 +3328,8 @@
    "Car Class": "676 A",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Jaguar",
@@ -2941,7 +3338,8 @@
    "Car Class": "750 S1",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Jaguar",
@@ -2950,16 +3348,18 @@
    "Car Class": "810 S2",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Jaguar",
    "Car Name": "2015 Jaguar XKR-S GT",
    "Car Type": "Track Toys",
-   "Car Class": "778 S1",
+   "Car Class": "671 A",
    "Country": "UK",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 5"
   },
   {
    "Make": "Jeep",
@@ -2968,7 +3368,8 @@
    "Car Class": "350 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Jeep",
@@ -2977,7 +3378,8 @@
    "Car Class": "635 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Jeep",
@@ -2986,7 +3388,8 @@
    "Car Class": "631 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Jeep",
@@ -2995,7 +3398,8 @@
    "Car Class": "336 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Jimco",
@@ -3004,7 +3408,8 @@
    "Car Class": "511 B",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Jimco",
@@ -3013,7 +3418,8 @@
    "Car Class": "652 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Koenigsegg",
@@ -3022,7 +3428,8 @@
    "Car Class": "900 S2",
    "Country": "Sweden",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Koenigsegg",
@@ -3031,7 +3438,8 @@
    "Car Class": "810 S2",
    "Country": "Sweden",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Koenigsegg",
@@ -3040,7 +3448,8 @@
    "Car Class": "890 S2",
    "Country": "Sweden",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Koenigsegg",
@@ -3049,7 +3458,8 @@
    "Car Class": "886 S2",
    "Country": "Sweden",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Koenigsegg",
@@ -3058,7 +3468,8 @@
    "Car Class": "890 S2",
    "Country": "Sweden",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Koenigsegg",
@@ -3067,7 +3478,8 @@
    "Car Class": "899 S2",
    "Country": "Sweden",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Koenigsegg",
@@ -3076,7 +3488,8 @@
    "Car Class": "900 S2",
    "Country": "Sweden",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Launch"
   },
   {
    "Make": "KTM",
@@ -3085,7 +3498,8 @@
    "Car Class": "749 S1",
    "Country": "Austria",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3094,16 +3508,18 @@
    "Car Class": "505 B",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
    "Car Name": "1973 Lamborghini Espada 400 GT",
    "Car Type": "Retro Supercars",
-   "Car Class": "597 B",
+   "Car Class": "477 C",
    "Country": "Italy",
-   "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Collection": "Seasonal",
+   "Add-Ons": "",
+   "Added": "Series 6"
   },
   {
    "Make": "Lamborghini",
@@ -3112,7 +3528,8 @@
    "Car Class": "622 A",
    "Country": "Italy",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3121,7 +3538,8 @@
    "Car Class": "649 A",
    "Country": "Italy",
    "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3130,7 +3548,8 @@
    "Car Class": "823 S2",
    "Country": "Italy",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3139,7 +3558,8 @@
    "Car Class": "707 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3148,7 +3568,8 @@
    "Car Class": "871 S2",
    "Country": "Italy",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3157,7 +3578,8 @@
    "Car Class": "753 S1",
    "Country": "Italy",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3166,7 +3588,8 @@
    "Car Class": "685 A",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3175,7 +3598,8 @@
    "Car Class": "834 S2",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3184,7 +3608,8 @@
    "Car Class": "738 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin, Loyalty",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3193,7 +3618,8 @@
    "Car Class": "792 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin, Loyalty",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3202,7 +3628,8 @@
    "Car Class": "794 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3211,7 +3638,8 @@
    "Car Class": "659 A",
    "Country": "Italy",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3220,7 +3648,8 @@
    "Car Class": "911 R",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3229,7 +3658,8 @@
    "Car Class": "761 S1",
    "Country": "Italy",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3238,7 +3668,8 @@
    "Car Class": "783 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3247,7 +3678,8 @@
    "Car Class": "797 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3256,7 +3688,8 @@
    "Car Class": "773 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3265,7 +3698,8 @@
    "Car Class": "794 S1",
    "Country": "Italy",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3274,7 +3708,8 @@
    "Car Class": "757 S1",
    "Country": "Italy",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 3"
   },
   {
    "Make": "Lamborghini",
@@ -3283,7 +3718,8 @@
    "Car Class": "738 S1",
    "Country": "Italy",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3292,7 +3728,8 @@
    "Car Class": "747 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3301,7 +3738,8 @@
    "Car Class": "829 S2",
    "Country": "Italy",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lamborghini",
@@ -3310,7 +3748,8 @@
    "Car Class": "801 S2",
    "Country": "Italy",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 3"
   },
   {
    "Make": "Lancia",
@@ -3318,8 +3757,9 @@
    "Car Type": "Classic Rally",
    "Car Class": "483 C",
    "Country": "Italy",
-   "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Collection": "Treasure Cars",
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lancia",
@@ -3328,7 +3768,8 @@
    "Car Class": "555 B",
    "Country": "Italy",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 3"
   },
   {
    "Make": "Lancia",
@@ -3337,7 +3778,8 @@
    "Car Class": "564 B",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lancia",
@@ -3346,7 +3788,18 @@
    "Car Class": "489 C",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
+  },
+  {
+   "Make": "Land Rover",
+   "Car Name": "1973 Land Rover Range Rover",
+   "Car Type": "Pickups & 4x4's",
+   "Car Class": "177 D",
+   "Country": "UK",
+   "Collection": "Seasonal",
+   "Add-Ons": "",
+   "Added": "Series 9"
   },
   {
    "Make": "Land Rover",
@@ -3355,7 +3808,8 @@
    "Car Class": "604 A",
    "Country": "UK",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Land Rover",
@@ -3364,7 +3818,8 @@
    "Car Class": "427 C",
    "Country": "UK",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lexus",
@@ -3373,7 +3828,8 @@
    "Car Class": "699 A",
    "Country": "USA",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lexus",
@@ -3382,7 +3838,8 @@
    "Car Class": "900 S2",
    "Country": "USA",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lexus",
@@ -3391,7 +3848,8 @@
    "Car Class": "623 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lexus",
@@ -3400,7 +3858,18 @@
    "Car Class": "592 B",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
+  },
+  {
+   "Make": "Lexus",
+   "Car Name": "2024 Lexus GX 550 Overtrail",
+   "Car Type": "Sports Utility Heroes",
+   "Car Class": "435 C",
+   "Country": "USA",
+   "Collection": "Seasonal",
+   "Add-Ons": "",
+   "Added": "Series 9"
   },
   {
    "Make": "Lincoln",
@@ -3409,7 +3878,8 @@
    "Car Class": "267 D",
    "Country": "USA",
    "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lotus",
@@ -3418,7 +3888,8 @@
    "Car Class": "709 S1",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lotus",
@@ -3427,16 +3898,18 @@
    "Car Class": "589 B",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lotus",
    "Car Name": "2002 Lotus Esprit V8",
    "Car Type": "Retro Supercars",
-   "Car Class": "731 S1",
+   "Car Class": "619 A",
    "Country": "UK",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 5"
   },
   {
    "Make": "Lotus",
@@ -3445,7 +3918,8 @@
    "Car Class": "732 S1",
    "Country": "UK",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lotus",
@@ -3454,7 +3928,8 @@
    "Car Class": "998 R",
    "Country": "UK",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lotus",
@@ -3463,7 +3938,8 @@
    "Car Class": "937 R",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lotus",
@@ -3472,7 +3948,8 @@
    "Car Class": "900 S2",
    "Country": "UK",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "VIP"
+   "Add-Ons": "VIP",
+   "Added": "Launch"
   },
   {
    "Make": "Lotus",
@@ -3481,7 +3958,8 @@
    "Car Class": "656 A",
    "Country": "UK",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Lucid",
@@ -3490,7 +3968,8 @@
    "Car Class": "820 S2",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Maserati",
@@ -3499,7 +3978,8 @@
    "Car Class": "591 B",
    "Country": "Italy",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Maserati",
@@ -3508,7 +3988,8 @@
    "Car Class": "751 S1",
    "Country": "Italy",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Maserati",
@@ -3517,7 +3998,8 @@
    "Car Class": "912 R",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Maserati",
@@ -3526,7 +4008,8 @@
    "Car Class": "753 S1",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mazda",
@@ -3535,7 +4018,8 @@
    "Car Class": "394 D",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mazda",
@@ -3544,7 +4028,8 @@
    "Car Class": "328 D",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mazda",
@@ -3553,7 +4038,8 @@
    "Car Class": "600 B",
    "Country": "Japan",
    "Collection": "Aftermarket",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mazda",
@@ -3562,7 +4048,8 @@
    "Car Class": "702 S1",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Launch"
   },
   {
    "Make": "Mazda",
@@ -3570,8 +4057,19 @@
    "Car Type": "Retro Sports Cars",
    "Car Class": "357 D",
    "Country": "Japan",
-   "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Collection": "Treasure Cars",
+   "Add-Ons": "",
+   "Added": "Launch"
+  },
+  {
+   "Make": "Mazda",
+   "Car Name": "1986 Mazda TRMNL Racing RX-7",
+   "Car Type": "Track Toys",
+   "Car Class": "624 A",
+   "Country": "Japan",
+   "Collection": "Autoshow DLC",
+   "Add-Ons": "Car Pass",
+   "Added": "Series 8"
   },
   {
    "Make": "Mazda",
@@ -3580,7 +4078,8 @@
    "Car Class": "451 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mazda",
@@ -3589,7 +4088,8 @@
    "Car Class": "988 R",
    "Country": "Japan",
    "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mazda",
@@ -3598,7 +4098,18 @@
    "Car Class": "548 B",
    "Country": "Japan",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
+  },
+  {
+   "Make": "Mazda",
+   "Car Name": "1993 Mazda TRMNL Racing RX-7",
+   "Car Type": "Drift Cars",
+   "Car Class": "795 S1",
+   "Country": "Japan",
+   "Collection": "Seasonal",
+   "Add-Ons": "",
+   "Added": "Series 8"
   },
   {
    "Make": "Mazda",
@@ -3607,7 +4118,8 @@
    "Car Class": "329 D",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mazda",
@@ -3616,7 +4128,8 @@
    "Car Class": "850 S2",
    "Country": "Japan",
    "Collection": "Aftermarket",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mazda",
@@ -3625,7 +4138,8 @@
    "Car Class": "469 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mazda",
@@ -3634,7 +4148,8 @@
    "Car Class": "926 R",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mazda",
@@ -3643,7 +4158,8 @@
    "Car Class": "536 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mazda",
@@ -3652,7 +4168,8 @@
    "Car Class": "508 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mazda",
@@ -3661,7 +4178,8 @@
    "Car Class": "432 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mazda",
@@ -3670,7 +4188,8 @@
    "Car Class": "499 C",
    "Country": "Japan",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mazda",
@@ -3679,7 +4198,8 @@
    "Car Class": "586 B",
    "Country": "Japan",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mazda",
@@ -3688,7 +4208,8 @@
    "Car Class": "509 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "McLaren",
@@ -3697,7 +4218,8 @@
    "Car Class": "713 S1",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "McLaren",
@@ -3706,7 +4228,8 @@
    "Car Class": "769 S1",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "McLaren",
@@ -3715,7 +4238,8 @@
    "Car Class": "727 S1",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "McLaren",
@@ -3724,7 +4248,8 @@
    "Car Class": "848 S2",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "McLaren",
@@ -3733,7 +4258,8 @@
    "Car Class": "765 S1",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "McLaren",
@@ -3742,7 +4268,8 @@
    "Car Class": "721 S1",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "McLaren",
@@ -3751,7 +4278,8 @@
    "Car Class": "780 S1",
    "Country": "UK",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "McLaren",
@@ -3760,7 +4288,8 @@
    "Car Class": "835 S2",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "McLaren",
@@ -3769,7 +4298,8 @@
    "Car Class": "773 S1",
    "Country": "UK",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "McLaren",
@@ -3778,7 +4308,8 @@
    "Car Class": "829 S2",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "McLaren",
@@ -3787,7 +4318,8 @@
    "Car Class": "787 S1",
    "Country": "UK",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "McLaren",
@@ -3796,7 +4328,8 @@
    "Car Class": "766 S1",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "McLaren",
@@ -3805,7 +4338,8 @@
    "Car Class": "918 R",
    "Country": "UK",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 5"
   },
   {
    "Make": "Mercedes-AMG",
@@ -3814,7 +4348,8 @@
    "Car Class": "691 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-AMG",
@@ -3823,7 +4358,8 @@
    "Car Class": "645 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-AMG",
@@ -3832,7 +4368,8 @@
    "Car Class": "764 S1",
    "Country": "Germany",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-AMG",
@@ -3841,7 +4378,8 @@
    "Car Class": "674 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-AMG",
@@ -3850,7 +4388,8 @@
    "Car Class": "664 A",
    "Country": "Germany",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-AMG",
@@ -3859,7 +4398,8 @@
    "Car Class": "782 S1",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-AMG",
@@ -3868,7 +4408,8 @@
    "Car Class": "900 S2",
    "Country": "Germany",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Welcome Pack"
+   "Add-Ons": "Welcome Pack",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-AMG",
@@ -3877,7 +4418,8 @@
    "Car Class": "620 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-AMG",
@@ -3886,7 +4428,8 @@
    "Car Class": "900 S2",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-AMG",
@@ -3895,7 +4438,8 @@
    "Car Class": "690 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-AMG",
@@ -3904,7 +4448,8 @@
    "Car Class": "742 S1",
    "Country": "Germany",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 6"
   },
   {
    "Make": "Mercedes-Benz",
@@ -3913,7 +4458,8 @@
    "Car Class": "388 D",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-Benz",
@@ -3922,7 +4468,8 @@
    "Car Class": "599 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-Benz",
@@ -3931,7 +4478,8 @@
    "Car Class": "565 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-Benz",
@@ -3940,7 +4488,8 @@
    "Car Class": "460 C",
    "Country": "Germany",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-Benz",
@@ -3949,7 +4498,8 @@
    "Car Class": "700 A",
    "Country": "Germany",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-Benz",
@@ -3958,7 +4508,8 @@
    "Car Class": "713 S1",
    "Country": "Germany",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-Benz",
@@ -3967,7 +4518,8 @@
    "Car Class": "699 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-Benz",
@@ -3976,7 +4528,8 @@
    "Car Class": "654 A",
    "Country": "Germany",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-Benz",
@@ -3985,7 +4538,8 @@
    "Car Class": "582 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-Benz",
@@ -3994,7 +4548,8 @@
    "Car Class": "530 B",
    "Country": "Germany",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-Benz",
@@ -4003,7 +4558,8 @@
    "Car Class": "489 C",
    "Country": "Germany",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-Benz",
@@ -4012,7 +4568,8 @@
    "Car Class": "100 D",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mercedes-Benz",
@@ -4021,7 +4578,8 @@
    "Car Class": "258 D",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Meyers",
@@ -4030,7 +4588,8 @@
    "Car Class": "201 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Meyers",
@@ -4039,7 +4598,8 @@
    "Car Class": "540 B",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "MG",
@@ -4048,7 +4608,8 @@
    "Car Class": "627 A",
    "Country": "UK",
    "Collection": "Autoshow, Collection Journal, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "MINI",
@@ -4057,7 +4618,8 @@
    "Car Class": "158 D",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "MINI",
@@ -4066,7 +4628,8 @@
    "Car Class": "509 B",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "MINI",
@@ -4075,7 +4638,8 @@
    "Car Class": "523 B",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "MINI",
@@ -4084,7 +4648,8 @@
    "Car Class": "514 B",
    "Country": "UK",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "MINI",
@@ -4093,7 +4658,8 @@
    "Car Class": "599 B",
    "Country": "UK",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mitsubishi",
@@ -4102,7 +4668,8 @@
    "Car Class": "446 C",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 4"
   },
   {
    "Make": "Mitsubishi",
@@ -4111,7 +4678,8 @@
    "Car Class": "166 D",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Time Attack Car Pack"
+   "Add-Ons": "Time Attack Car Pack",
+   "Added": "Launch"
   },
   {
    "Make": "Mitsubishi",
@@ -4120,7 +4688,8 @@
    "Car Class": "431 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mitsubishi",
@@ -4129,7 +4698,8 @@
    "Car Class": "436 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mitsubishi",
@@ -4137,8 +4707,9 @@
    "Car Type": "Retro Rally",
    "Car Class": "518 B",
    "Country": "Japan",
-   "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Collection": "Treasure Cars",
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mitsubishi",
@@ -4147,7 +4718,8 @@
    "Car Class": "190 D",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mitsubishi",
@@ -4156,7 +4728,8 @@
    "Car Class": "495 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mitsubishi",
@@ -4165,7 +4738,8 @@
    "Car Class": "346 D",
    "Country": "Japan",
    "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mitsubishi",
@@ -4174,7 +4748,8 @@
    "Car Class": "574 B",
    "Country": "Japan",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mitsubishi",
@@ -4183,7 +4758,8 @@
    "Car Class": "555 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mitsubishi",
@@ -4192,7 +4768,8 @@
    "Car Class": "700 A",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Welcome Pack"
+   "Add-Ons": "Welcome Pack",
+   "Added": "Launch"
   },
   {
    "Make": "Mitsubishi",
@@ -4201,7 +4778,8 @@
    "Car Class": "962 R",
    "Country": "Japan",
    "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mitsubishi",
@@ -4210,7 +4788,8 @@
    "Car Class": "521 B",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Mitsubishi",
@@ -4219,7 +4798,8 @@
    "Car Class": "534 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4228,7 +4808,8 @@
    "Car Class": "369 D",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4237,7 +4818,8 @@
    "Car Class": "380 D",
    "Country": "Japan",
    "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4246,7 +4828,8 @@
    "Car Class": "157 D",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 3"
   },
   {
    "Make": "Nissan",
@@ -4255,7 +4838,8 @@
    "Car Class": "407 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4264,7 +4848,8 @@
    "Car Class": "847 S2",
    "Country": "Japan",
    "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4273,7 +4858,8 @@
    "Car Class": "545 B",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 7"
   },
   {
    "Make": "Nissan",
@@ -4282,7 +4868,8 @@
    "Car Class": "414 C",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 4"
   },
   {
    "Make": "Nissan",
@@ -4290,8 +4877,9 @@
    "Car Type": "Pickups & 4x4's",
    "Car Class": "123 D",
    "Country": "Japan",
-   "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Collection": "Treasure Cars",
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4300,7 +4888,8 @@
    "Car Class": "175 D",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4309,7 +4898,8 @@
    "Car Class": "432 C",
    "Country": "Japan",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4318,7 +4908,8 @@
    "Car Class": "145 D",
    "Country": "Japan",
    "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4327,7 +4918,8 @@
    "Car Class": "131 D",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4336,7 +4928,8 @@
    "Car Class": "800 S1",
    "Country": "Japan",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4345,7 +4938,8 @@
    "Car Class": "455 C",
    "Country": "Japan",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4354,7 +4948,8 @@
    "Car Class": "858 S2",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4363,7 +4958,8 @@
    "Car Class": "486 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4371,8 +4967,9 @@
    "Car Type": "Eclectic Domestics",
    "Car Class": "234 D",
    "Country": "Japan",
-   "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Collection": "Treasure Cars",
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4381,7 +4978,8 @@
    "Car Class": "541 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4390,7 +4988,8 @@
    "Car Class": "923 R",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Time Attack Car Pack"
+   "Add-Ons": "Time Attack Car Pack",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4399,7 +4998,8 @@
    "Car Class": "339 D",
    "Country": "Japan",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4408,7 +5008,8 @@
    "Car Class": "497 C",
    "Country": "Japan",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4417,7 +5018,8 @@
    "Car Class": "499 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4426,7 +5028,8 @@
    "Car Class": "498 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4435,7 +5038,18 @@
    "Car Class": "545 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
+  },
+  {
+   "Make": "Nissan",
+   "Car Name": "1996 Nissan NISMO 400R",
+   "Car Type": "Retro Sports Cars",
+   "Car Class": "643 A",
+   "Country": "Japan",
+   "Collection": "Autoshow DLC",
+   "Add-Ons": "Car Pass",
+   "Added": "Series 8"
   },
   {
    "Make": "Nissan",
@@ -4444,7 +5058,8 @@
    "Car Class": "555 B",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4453,7 +5068,8 @@
    "Car Class": "439 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4462,7 +5078,8 @@
    "Car Class": "848 S2",
    "Country": "Japan",
    "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4471,7 +5088,8 @@
    "Car Class": "774 S1",
    "Country": "Japan",
    "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4480,7 +5098,8 @@
    "Car Class": "494 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4489,7 +5108,8 @@
    "Car Class": "547 B",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4498,7 +5118,8 @@
    "Car Class": "996 R",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Time Attack Car Pack"
+   "Add-Ons": "Time Attack Car Pack",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4507,7 +5128,8 @@
    "Car Class": "590 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4516,7 +5138,8 @@
    "Car Class": "551 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4525,7 +5148,8 @@
    "Car Class": "534 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4534,7 +5158,8 @@
    "Car Class": "568 B",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4543,7 +5168,8 @@
    "Car Class": "703 S1",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4552,7 +5178,8 @@
    "Car Class": "850 S2",
    "Country": "Japan",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4561,7 +5188,8 @@
    "Car Class": "709 S1",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4570,7 +5198,8 @@
    "Car Class": "603 A",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4579,7 +5208,8 @@
    "Car Class": "736 S1",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4588,7 +5218,8 @@
    "Car Class": "741 S1",
    "Country": "Japan",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Nissan",
@@ -4597,7 +5228,8 @@
    "Car Class": "652 A",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Noble",
@@ -4606,7 +5238,8 @@
    "Car Class": "793 S1",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Opel",
@@ -4615,7 +5248,8 @@
    "Car Class": "576 B",
    "Country": "Germany",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Pagani",
@@ -4624,7 +5258,8 @@
    "Car Class": "918 R",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Pagani",
@@ -4633,7 +5268,8 @@
    "Car Class": "812 S2",
    "Country": "Italy",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Pagani",
@@ -4642,7 +5278,8 @@
    "Car Class": "851 S2",
    "Country": "Italy",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Pagani",
@@ -4651,7 +5288,8 @@
    "Car Class": "954 R",
    "Country": "Italy",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Peel",
@@ -4660,7 +5298,8 @@
    "Car Class": "100 D",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Peel",
@@ -4669,7 +5308,8 @@
    "Car Class": "100 D",
    "Country": "UK",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Partnership DLC"
+   "Add-Ons": "Partnership DLC",
+   "Added": "Launch"
   },
   {
    "Make": "Penhall",
@@ -4678,7 +5318,8 @@
    "Car Class": "541 B",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Peugeot",
@@ -4687,7 +5328,8 @@
    "Car Class": "500 C",
    "Country": "France",
    "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Peugeot",
@@ -4696,7 +5338,8 @@
    "Car Class": "350 D",
    "Country": "France",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Peugeot",
@@ -4705,7 +5348,8 @@
    "Car Class": "632 A",
    "Country": "France",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Plymouth",
@@ -4714,7 +5358,8 @@
    "Car Class": "361 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Plymouth",
@@ -4723,7 +5368,8 @@
    "Car Class": "445 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Plymouth",
@@ -4732,7 +5378,8 @@
    "Car Class": "441 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Polaris",
@@ -4741,7 +5388,8 @@
    "Car Class": "439 C",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Polaris",
@@ -4750,7 +5398,8 @@
    "Car Class": "496 C",
    "Country": "USA",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Pontiac",
@@ -4759,7 +5408,8 @@
    "Car Class": "312 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Pontiac",
@@ -4768,7 +5418,8 @@
    "Car Class": "382 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4777,7 +5428,8 @@
    "Car Class": "777 S1",
    "Country": "Germany",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4786,7 +5438,8 @@
    "Car Class": "998 R",
    "Country": "Germany",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4795,7 +5448,8 @@
    "Car Class": "490 C",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4804,7 +5458,8 @@
    "Car Class": "550 B",
    "Country": "Germany",
    "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4813,7 +5468,8 @@
    "Car Class": "623 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4822,7 +5478,8 @@
    "Car Class": "840 S2",
    "Country": "Germany",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 4"
   },
   {
    "Make": "Porsche",
@@ -4831,7 +5488,8 @@
    "Car Class": "561 B",
    "Country": "Germany",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 5"
   },
   {
    "Make": "Porsche",
@@ -4839,8 +5497,19 @@
    "Car Type": "Retro Supercars",
    "Car Class": "661 A",
    "Country": "Germany",
-   "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Collection": "Treasure Cars",
+   "Add-Ons": "",
+   "Added": "Launch"
+  },
+  {
+   "Make": "Porsche",
+   "Car Name": "1989 Porsche #65 Rothsport Racing 911 'Desert Flyer'",
+   "Car Type": "Rally Monsters",
+   "Car Class": "605 A",
+   "Country": "Germany",
+   "Collection": "Seasonal",
+   "Add-Ons": "",
+   "Added": "Series 8"
   },
   {
    "Make": "Porsche",
@@ -4849,7 +5518,8 @@
    "Car Class": "539 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4858,7 +5528,8 @@
    "Car Class": "652 A",
    "Country": "Germany",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4867,7 +5538,8 @@
    "Car Class": "563 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4876,7 +5548,8 @@
    "Car Class": "594 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4885,7 +5558,8 @@
    "Car Class": "644 A",
    "Country": "Germany",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4894,7 +5568,8 @@
    "Car Class": "746 S1",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4903,7 +5578,8 @@
    "Car Class": "758 S1",
    "Country": "Germany",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4912,7 +5588,8 @@
    "Car Class": "674 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4921,7 +5598,8 @@
    "Car Class": "856 S2",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4930,7 +5608,8 @@
    "Car Class": "726 S1",
    "Country": "Germany",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4939,7 +5618,8 @@
    "Car Class": "858 S2",
    "Country": "Germany",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4948,7 +5628,8 @@
    "Car Class": "675 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4957,7 +5638,8 @@
    "Car Class": "803 S2",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4966,7 +5648,8 @@
    "Car Class": "638 A",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4975,7 +5658,8 @@
    "Car Class": "528 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4984,7 +5668,8 @@
    "Car Class": "853 S2",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -4993,7 +5678,8 @@
    "Car Class": "714 S1",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -5002,7 +5688,8 @@
    "Car Class": "760 S1",
    "Country": "Germany",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -5011,7 +5698,8 @@
    "Car Class": "725 S1",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -5020,7 +5708,8 @@
    "Car Class": "752 S1",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -5029,7 +5718,8 @@
    "Car Class": "865 S2",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -5038,7 +5728,8 @@
    "Car Class": "737 S1",
    "Country": "Germany",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -5047,7 +5738,8 @@
    "Car Class": "758 S1",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -5056,7 +5748,8 @@
    "Car Class": "700 A",
    "Country": "Germany",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -5065,7 +5758,8 @@
    "Car Class": "774 S1",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Porsche",
@@ -5074,7 +5768,8 @@
    "Car Class": "647 A",
    "Country": "Germany",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 7"
   },
   {
    "Make": "Radical",
@@ -5083,7 +5778,8 @@
    "Car Class": "842 S2",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ram",
@@ -5092,7 +5788,8 @@
    "Car Class": "514 B",
    "Country": "USA",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Reliant",
@@ -5101,7 +5798,8 @@
    "Car Class": "100 D",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Renault",
@@ -5110,7 +5808,18 @@
    "Car Class": "322 D",
    "Country": "France",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
+  },
+  {
+   "Make": "Renault",
+   "Car Name": "1968 Renault 4L Export",
+   "Car Type": "Cult Cars",
+   "Car Class": "100 D",
+   "Country": "France",
+   "Collection": "Seasonal",
+   "Add-Ons": "",
+   "Added": "Series 9"
   },
   {
    "Make": "Renault",
@@ -5119,7 +5828,8 @@
    "Car Class": "417 C",
    "Country": "France",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Renault",
@@ -5128,7 +5838,8 @@
    "Car Class": "400 D",
    "Country": "France",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Renault",
@@ -5137,7 +5848,8 @@
    "Car Class": "508 B",
    "Country": "France",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 5"
   },
   {
    "Make": "Renault",
@@ -5146,7 +5858,8 @@
    "Car Class": "561 B",
    "Country": "France",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Renault",
@@ -5155,7 +5868,8 @@
    "Car Class": "538 B",
    "Country": "France",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Renault",
@@ -5164,7 +5878,8 @@
    "Car Class": "547 B",
    "Country": "France",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Rimac",
@@ -5173,7 +5888,8 @@
    "Car Class": "913 R",
    "Country": "Croatia",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Rivian",
@@ -5182,7 +5898,8 @@
    "Car Class": "607 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "RJ Anderson",
@@ -5191,7 +5908,8 @@
    "Car Class": "674 A",
    "Country": "USA",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "RJ Anderson",
@@ -5200,7 +5918,8 @@
    "Car Class": "677 A",
    "Country": "USA",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Saleen",
@@ -5209,7 +5928,8 @@
    "Car Class": "773 S1",
    "Country": "USA",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 6"
   },
   {
    "Make": "Saleen",
@@ -5218,7 +5938,8 @@
    "Car Class": "835 S2",
    "Country": "USA",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Schuppan",
@@ -5227,7 +5948,8 @@
    "Car Class": "764 S1",
    "Country": "UK",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Shelby",
@@ -5236,7 +5958,8 @@
    "Car Class": "582 B",
    "Country": "USA",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Shelby",
@@ -5245,7 +5968,8 @@
    "Car Class": "515 B",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "SIERRA Cars",
@@ -5254,7 +5978,8 @@
    "Car Class": "926 R",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "SIERRA Cars",
@@ -5263,7 +5988,8 @@
    "Car Class": "346 D",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "SIERRA Cars",
@@ -5272,7 +5998,8 @@
    "Car Class": "635 A",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "SRT",
@@ -5281,7 +6008,8 @@
    "Car Class": "707 S1",
    "Country": "USA",
    "Collection": "Autoshow, Wheelspin, Loyalty",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Subaru",
@@ -5290,7 +6018,8 @@
    "Car Class": "159 D",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Subaru",
@@ -5299,7 +6028,8 @@
    "Car Class": "406 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Subaru",
@@ -5308,7 +6038,8 @@
    "Car Class": "281 D",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Subaru",
@@ -5317,7 +6048,8 @@
    "Car Class": "900 S2",
    "Country": "Japan",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Subaru",
@@ -5326,7 +6058,8 @@
    "Car Class": "466 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Subaru",
@@ -5335,7 +6068,8 @@
    "Car Class": "600 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Subaru",
@@ -5344,7 +6078,18 @@
    "Car Class": "552 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
+  },
+  {
+   "Make": "Subaru",
+   "Car Name": "2005 Subaru Forester STi Version",
+   "Car Type": "Sports Utility Heroes",
+   "Car Class": "528 B",
+   "Country": "Japan",
+   "Collection": "Seasonal",
+   "Add-Ons": "",
+   "Added": "Series 9"
   },
   {
    "Make": "Subaru",
@@ -5353,7 +6098,8 @@
    "Car Class": "570 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Subaru",
@@ -5362,7 +6108,8 @@
    "Car Class": "549 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Subaru",
@@ -5371,7 +6118,8 @@
    "Car Class": "539 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Subaru",
@@ -5380,7 +6128,8 @@
    "Car Class": "547 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Subaru",
@@ -5389,7 +6138,8 @@
    "Car Class": "463 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Subaru",
@@ -5398,7 +6148,8 @@
    "Car Class": "555 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Subaru",
@@ -5407,7 +6158,8 @@
    "Car Class": "757 S1",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Subaru",
@@ -5416,7 +6168,8 @@
    "Car Class": "574 B",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Subaru",
@@ -5425,7 +6178,8 @@
    "Car Class": "551 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Subaru",
@@ -5434,7 +6188,8 @@
    "Car Class": "700 A",
    "Country": "Japan",
    "Collection": "Aftermarket",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Subaru",
@@ -5443,7 +6198,18 @@
    "Car Class": "538 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
+  },
+  {
+   "Make": "Subaru",
+   "Car Name": "2024 Subaru Outback Wilderness",
+   "Car Type": "Sports Utility Heroes",
+   "Car Class": "420 C",
+   "Country": "Japan",
+   "Collection": "Seasonal",
+   "Add-Ons": "",
+   "Added": "Series 9"
   },
   {
    "Make": "Toyota",
@@ -5452,7 +6218,8 @@
    "Car Class": "141 D",
    "Country": "Japan",
    "Collection": "Collection Journal, Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5461,7 +6228,8 @@
    "Car Class": "141 D",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Partnership DLC"
+   "Add-Ons": "Partnership DLC",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5470,7 +6238,8 @@
    "Car Class": "377 D",
    "Country": "Japan",
    "Collection": "Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5479,7 +6248,8 @@
    "Car Class": "287 D",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 4"
   },
   {
    "Make": "Toyota",
@@ -5488,7 +6258,8 @@
    "Car Class": "197 D",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5497,7 +6268,8 @@
    "Car Class": "157 D",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5506,7 +6278,8 @@
    "Car Class": "376 D",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5515,7 +6288,8 @@
    "Car Class": "600 B",
    "Country": "Japan",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5524,7 +6298,8 @@
    "Car Class": "397 D",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5533,7 +6308,8 @@
    "Car Class": "484 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5542,7 +6318,8 @@
    "Car Class": "344 D",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5551,7 +6328,8 @@
    "Car Class": "438 C",
    "Country": "Japan",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5560,7 +6338,8 @@
    "Car Class": "453 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5569,7 +6348,8 @@
    "Car Class": "584 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5578,7 +6358,8 @@
    "Car Class": "479 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5587,7 +6368,8 @@
    "Car Class": "828 S2",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Time Attack Car Pack"
+   "Add-Ons": "Time Attack Car Pack",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5596,7 +6378,8 @@
    "Car Class": "522 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5605,7 +6388,8 @@
    "Car Class": "435 C",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5614,7 +6398,8 @@
    "Car Class": "504 B",
    "Country": "Japan",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5623,7 +6408,8 @@
    "Car Class": "491 C",
    "Country": "Japan",
    "Collection": "Autoshow, Collection Journal, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5632,7 +6418,8 @@
    "Car Class": "529 B",
    "Country": "Japan",
    "Collection": "Autoshow, Collection Journal, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5641,7 +6428,8 @@
    "Car Class": "461 C",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5650,7 +6438,8 @@
    "Car Class": "433 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5659,7 +6448,18 @@
    "Car Class": "181 D",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
+  },
+  {
+   "Make": "Toyota",
+   "Car Name": "2007 Toyota Hilux Arctic Trucks AT38",
+   "Car Type": "Pickups & 4x4's",
+   "Car Class": "362 D",
+   "Country": "Japan",
+   "Collection": "Seasonal",
+   "Add-Ons": "",
+   "Added": "Series 9"
   },
   {
    "Make": "Toyota",
@@ -5668,7 +6468,8 @@
    "Car Class": "460 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5677,7 +6478,8 @@
    "Car Class": "685 A",
    "Country": "Japan",
    "Collection": "Collection Journal, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5686,7 +6488,8 @@
    "Car Class": "332 D",
    "Country": "Japan",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5695,7 +6498,8 @@
    "Car Class": "248 D",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5704,7 +6508,8 @@
    "Car Class": "421 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5713,7 +6518,8 @@
    "Car Class": "409 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5722,7 +6528,8 @@
    "Car Class": "998 R",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "VIP"
+   "Add-Ons": "VIP",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5731,7 +6538,8 @@
    "Car Class": "616 A",
    "Country": "Japan",
    "Collection": "Autoshow, Collection Journal, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5740,7 +6548,8 @@
    "Car Class": "558 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5749,7 +6558,8 @@
    "Car Class": "556 B",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5758,7 +6568,8 @@
    "Car Class": "525 B",
    "Country": "Japan",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5767,7 +6578,8 @@
    "Car Class": "596 B",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Launch"
   },
   {
    "Make": "Toyota",
@@ -5776,7 +6588,18 @@
    "Car Class": "472 C",
    "Country": "Japan",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 3"
+  },
+  {
+   "Make": "Toyota",
+   "Car Name": "2025 Toyota 4Runner TRD Pro",
+   "Car Type": "Pickups & 4x4's",
+   "Car Class": "474 C",
+   "Country": "Japan",
+   "Collection": "Seasonal",
+   "Add-Ons": "",
+   "Added": "Series 8"
   },
   {
    "Make": "Toyota",
@@ -5785,7 +6608,8 @@
    "Car Class": "456 C",
    "Country": "Japan",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "TVR",
@@ -5794,7 +6618,8 @@
    "Car Class": "770 S1",
    "Country": "UK",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "TVR",
@@ -5803,7 +6628,8 @@
    "Car Class": "672 A",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "TVR",
@@ -5812,7 +6638,8 @@
    "Car Class": "729 S1",
    "Country": "UK",
    "Collection": "Autoshow",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Ultima",
@@ -5821,16 +6648,18 @@
    "Car Class": "925 R",
    "Country": "UK",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Vauxhall",
    "Car Name": "2006 Vauxhall Astra VXR",
-   "Car Type": "Hot Hatch",
-   "Car Class": "560 B",
+   "Car Type": "Super Hot Hatch",
+   "Car Class": "512 B",
    "Country": "UK",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Series 5"
   },
   {
    "Make": "Volkswagen",
@@ -5839,7 +6668,8 @@
    "Car Class": "100 D",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Volkswagen",
@@ -5848,7 +6678,8 @@
    "Car Class": "100 D",
    "Country": "Germany",
    "Collection": "Autoshow, Collection Journal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Volkswagen",
@@ -5857,7 +6688,8 @@
    "Car Class": "260 D",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Volkswagen",
@@ -5866,7 +6698,8 @@
    "Car Class": "100 D",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Volkswagen",
@@ -5875,7 +6708,8 @@
    "Car Class": "314 D",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Volkswagen",
@@ -5884,7 +6718,8 @@
    "Car Class": "440 C",
    "Country": "Germany",
    "Collection": "Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Volkswagen",
@@ -5893,7 +6728,8 @@
    "Car Class": "308 D",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Volkswagen",
@@ -5902,7 +6738,8 @@
    "Car Class": "426 C",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Volkswagen",
@@ -5911,7 +6748,8 @@
    "Car Class": "526 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Volkswagen",
@@ -5920,7 +6758,8 @@
    "Car Class": "548 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Volkswagen",
@@ -5929,7 +6768,8 @@
    "Car Class": "536 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Volkswagen",
@@ -5938,7 +6778,8 @@
    "Car Class": "764 S1",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Volkswagen",
@@ -5947,7 +6788,8 @@
    "Car Class": "546 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Volkswagen",
@@ -5956,7 +6798,8 @@
    "Car Class": "548 B",
    "Country": "Germany",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Volkswagen",
@@ -5965,7 +6808,8 @@
    "Car Class": "420 C",
    "Country": "Germany",
    "Collection": "Autoshow DLC",
-   "Add-Ons": "Car Pass"
+   "Add-Ons": "Car Pass",
+   "Added": "Series 7"
   },
   {
    "Make": "Volvo",
@@ -5974,7 +6818,8 @@
    "Car Class": "435 C",
    "Country": "Sweden",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Wuling",
@@ -5983,7 +6828,8 @@
    "Car Class": "107 D",
    "Country": "China",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Wuling",
@@ -5992,7 +6838,8 @@
    "Car Class": "800 S1",
    "Country": "China",
    "Collection": "Wheelspin, Seasonal",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Wuling",
@@ -6001,7 +6848,8 @@
    "Car Class": "100 D",
    "Country": "China",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   },
   {
    "Make": "Zenvo",
@@ -6010,7 +6858,8 @@
    "Car Class": "906 R",
    "Country": "Denmark",
    "Collection": "Autoshow, Wheelspin",
-   "Add-Ons": ""
+   "Add-Ons": "",
+   "Added": "Launch"
   }
  ]
 }

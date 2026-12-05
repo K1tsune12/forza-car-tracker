@@ -160,6 +160,7 @@ class CarTracker(tk.Tk):
         self.added_var = tk.StringVar(value=ALL)
         self.adv_open = False
         self.sort_col = None
+        self.hidden_cols = set()      # columns hidden from the table (per game view)
         self.sort_reverse = False
         self._save_after = None      # pending debounced view-state save
         self._loading_view = False   # guard: don't persist while restoring state
@@ -285,14 +286,46 @@ class CarTracker(tk.Tk):
         self._set_combo_values(self.added_combo, [label for label, _ in opts])
 
         has_seasons = bool(gd.seasons)
-        cols = ["owned"] + self.headers + (["added"] if has_seasons else []) + ["tags"]
-        self.tree["displaycolumns"] = cols
+        self._apply_columns()
         self.added_combo.configure(state="normal" if has_seasons else "disabled")
         if has_seasons:
             self.new_btn.pack(side="left", padx=(0, 8), before=self.adv_btn)
             self.new_btn.configure(text=tr("new_btn", s=i18n.season_name(gd.latest_season)))
         else:
             self.new_btn.pack_forget()
+
+    # ---- columns the user hid (right-click a column title) ----
+    def _all_columns(self):
+        return ["owned"] + self.headers + (["added"] if self.gd.seasons else []) + ["tags"]
+
+    def _apply_columns(self):
+        hidden = getattr(self, "hidden_cols", set())
+        self.tree["displaycolumns"] = [c for c in self._all_columns()
+                                       if c == "Car Name" or c not in hidden]
+
+    def _toggle_column(self, col):
+        if col in self.hidden_cols:
+            self.hidden_cols.discard(col)
+        else:
+            self.hidden_cols.add(col)
+        self._apply_columns()
+        self._save_view()
+
+    def _columns_menu(self, parent):
+        """A menu of checkboxes, one per column; the car name can't be hidden."""
+        t = THEMES[self.theme_name]
+        menu = tk.Menu(parent, tearoff=0, bg=t["panel"], fg=t["fg"],
+                       activebackground=t["accent"], activeforeground="#ffffff",
+                       selectcolor=t["fg"], borderwidth=0)
+        self._col_vars = {}
+        for col in self._all_columns():
+            if col == "Car Name":
+                continue
+            var = tk.BooleanVar(value=col not in self.hidden_cols)
+            self._col_vars[col] = var
+            menu.add_checkbutton(label=self._col_titles.get(col, col), variable=var,
+                                 command=lambda c=col: self._toggle_column(c))
+        return menu
 
     def _on_tab_changed(self, _event=None):
         try:
@@ -858,6 +891,7 @@ class CarTracker(tk.Tk):
             "added": adv["added"],
             "sort_col": self.sort_col,
             "sort_reverse": self.sort_reverse,
+            "hidden": sorted(getattr(self, "hidden_cols", set())),
         }
 
     def _save_view(self):
@@ -900,6 +934,10 @@ class CarTracker(tk.Tk):
             if self.sort_col == "added" and not self.gd.seasons:
                 self.sort_col = None
             self.sort_reverse = bool(v.get("sort_reverse", False))
+            hidden = v.get("hidden")
+            self.hidden_cols = {c for c in hidden if isinstance(c, str) and c != "Car Name"} \
+                if isinstance(hidden, list) else set()
+            self._apply_columns()
         finally:
             self._loading_view = False
         self._set_adv_open(self._count_adv_active() > 0)
@@ -1067,7 +1105,15 @@ class CarTracker(tk.Tk):
         return "break"
 
     def _on_tree_right_click(self, event):
-        """Context menu: mark, tags, quick filters by this car, copy names."""
+        """Context menu: mark, tags, quick filters by this car, copy names.
+        On a column title: which columns to show."""
+        if self.tree.identify_region(event.x, event.y) == "heading":
+            menu = self._columns_menu(self)
+            try:
+                menu.tk_popup(event.x_root, event.y_root)
+            finally:
+                menu.grab_release()
+            return "break"
         row = self.tree.identify_row(event.y)
         if row and row not in self.tree.selection():
             self.tree.selection_set(row)
@@ -1108,6 +1154,8 @@ class CarTracker(tk.Tk):
         menu.add_command(label=tr("cm_copy1") if len(ids) == 1
                          else tr("cm_copyn", n=len(ids)),
                          command=lambda: self._copy_names(ids))
+        menu.add_separator()
+        menu.add_cascade(label=tr("cm_columns"), menu=self._columns_menu(menu))
         try:
             menu.tk_popup(event.x_root, event.y_root)
         finally:

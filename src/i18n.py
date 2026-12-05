@@ -187,6 +187,7 @@ STRINGS = {
         "cm_tags": "🏷 Edit tags…", "cm_make": "Filter: make {v}", "cm_type": "Filter: {v}",
         "cm_class": "Filter: class {v}", "cm_added": "Filter: added in {v}",
         "cm_copy1": "Copy name", "cm_copyn": "Copy {n} names",
+        "cm_columns": "Columns",
         # tags dialog
         "tags_title": "Tags: {n} car(s)", "tags_head": "Tags for {n} selected car(s)",
         "tags_in": "(in {have}/{n})", "tags_none": "No tags yet. Create one below.",
@@ -314,6 +315,7 @@ STRINGS = {
         "cm_type": "Filtrar: {v}", "cm_class": "Filtrar: classe {v}",
         "cm_added": "Filtrar: adicionados na {v}",
         "cm_copy1": "Copiar nome", "cm_copyn": "Copiar {n} nomes",
+        "cm_columns": "Colunas",
         "tags_title": "Tags: {n} carro(s)", "tags_head": "Tags de {n} carro(s) selecionado(s)",
         "tags_in": "(em {have}/{n})", "tags_none": "Nenhuma tag ainda. Crie uma abaixo.",
         "tags_new": "Nova tag:", "apply": "Aplicar", "cancel": "Cancelar",
@@ -441,6 +443,7 @@ STRINGS = {
         "cm_type": "Filtrar: {v}", "cm_class": "Filtrar: clase {v}",
         "cm_added": "Filtrar: añadidos en {v}",
         "cm_copy1": "Copiar nombre", "cm_copyn": "Copiar {n} nombres",
+        "cm_columns": "Columnas",
         "tags_title": "Etiquetas: {n} coche(s)",
         "tags_head": "Etiquetas de {n} coche(s) seleccionado(s)",
         "tags_in": "(en {have}/{n})",

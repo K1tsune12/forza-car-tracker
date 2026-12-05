@@ -23,6 +23,8 @@ runtime dependencies) and packaged into a single Windows `.exe`.
 - 🏷️ **Tags**: label cars (e.g. *to tune later*) and filter by them.
 - 🖱️ **Right-click menu**: mark owned/missing, edit tags, filter by this make,
   type, class or series, copy names.
+- 🧱 **Columns**: right-click a column title to hide or show columns; each game
+  keeps its own choice.
 - 🌐 **Web access**: open the list on a phone, Steam Deck or browser on the same
   network while the app is open (see below).
 - ☁️ **Cloud sync**: keep progress in step across PCs and the Steam Deck plugin
